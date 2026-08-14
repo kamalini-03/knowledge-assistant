@@ -1,10 +1,10 @@
 # Knowledge Assistant
 
 Building an AI-based Knowledge Assistant using FastAPI, Retrieval-Augmented Generation (RAG), an LLM, and a small set of reference documents.
-The application accepts a user question, retrieves relevant information from the reference documents, and uses the retrieved context to generate an answer using the LLM(Gemini).
+The application accepts a user question, retrieves relevant information from the reference documents, and uses the retrieved context to generate an answer using the Gemini LLM.
 
 ## Project Structure
-
+```
 knowledge_assistant/
 │
 ├── api/
@@ -23,7 +23,7 @@ knowledge_assistant/
 │   ├── rag_service.py
 │   ├── reranker.py
 │   ├── retriever.py
-│   |── text_cleaner.py
+│   ├── text_cleaner.py
 │   └── vector_store.py
 │
 ├── evaluation/
@@ -50,11 +50,11 @@ knowledge_assistant/
 │   └── index.faiss
 │
 ├── .dockerignore
-├── .env
 ├── .gitignore
 ├── Dockerfile
 ├── README.md
 └── requirements.txt
+```
 
 ## Local Setup
 
@@ -117,9 +117,6 @@ The Dockerized application was verified locally.
     container.
 -   ".dockerignore" reduced the Docker build context from approximately
     1.24 GB to approximately 2.92 KB.
-
-## Deployment
-Current Deployment Status: The application has been successfully containerized and verified locally using Docker. Cloud Run deployment is currently pending because the available Google Cloud project does not have an active billing account.
 
 ## Prompt Versions
 
