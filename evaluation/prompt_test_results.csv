@@ -1,0 +1,336 @@
+test_id,category,question,prompt_version,answer
+Q01,Direct,What should an employee do if they have a work-related concern?,V1,"Based on the provided documents, if an employee has a work-related (or job-related) concern, they should:
+
+* Discuss or raise the concern with their immediate supervisor, or with any other supervisor or management representative of their choice with whom they feel comfortable, as soon as possible after the events causing the concern.
+* Pursue discussion of the concern until the matter is fully resolved. 
+* Voice concerns about work conditions or compensation openly and directly to their supervisors."
+Q01,Direct,What should an employee do if they have a work-related concern?,V2,"Based on the provided documents, if an employee has a work-related or job-related concern, they should:
+
+* **General work-related concerns:** Discuss them with their immediate supervisor, or with any other supervisor or management representative of their choice with whom they feel comfortable. This should be done as soon as possible after the events causing the concern, and employees are encouraged to pursue the discussion until the matter is fully resolved.
+* **Concerns about work conditions or compensation:** Voice these concerns openly and directly to their supervisors.
+* **Workplace safety concerns:** Raise them with their supervisor or bring them to the attention of the [TITLE] (which can be done anonymously and without fear of reprisal). 
+* **Concerns or issues related to drug or alcohol use:** Raise them with their supervisor or to the [TITLE]."
+Q01,Direct,What should an employee do if they have a work-related concern?,V3,"Based on the provided documents, if an employee has a work-related concern, they should:
+
+* **Discuss it with a supervisor or management representative:** Employees are encouraged to raise work-related concerns with their immediate supervisor, or another supervisor or management representative of their choice with whom they feel comfortable, as soon as possible after the events causing the concern.
+* **Pursue the matter:** Employees are encouraged to pursue discussions regarding their concerns until the matter is fully resolved. 
+* **Voice concerns about work conditions or compensation directly:** If the concerns involve work conditions or compensation, employees are strongly encouraged to voice them openly and directly to their supervisors."
+Q02,Direct,What types of personal information should employees keep updated with the organization?,V1,I could not find the answer in the provided documents.
+Q02,Direct,What types of personal information should employees keep updated with the organization?,V2,"Based on the provided documents, the information regarding what types of personal information employees should keep updated with the organization is not available."
+Q02,Direct,What types of personal information should employees keep updated with the organization?,V3,"Based on the provided documents, the information about what types of personal information employees should keep updated with the organization is not available."
+Q03,Direct,What should an employee do if they make an error on their time sheet?,V1,I could not find the answer in the provided documents.
+Q03,Direct,What should an employee do if they make an error on their time sheet?,V2,"Based on the provided documents, there is no mention of what an employee should do if they make an error on their time sheet. Therefore, this information is not available in the provided documents. 
+
+(Note: The context does mention on Page 11 that if there is an error in the *amount of pay*, the employee should promptly bring the discrepancy to the attention of the [TITLE] so corrections can be made, but it does not provide instructions regarding time sheet errors.)"
+Q03,Direct,What should an employee do if they make an error on their time sheet?,V3,"Based on the provided documents, there is no mention of what an employee should do if they make an error on their *time sheet*. 
+
+(Note: Page 11 does state that if there is an error in the *amount of pay*, the employee should promptly bring the discrepancy to the attention of the [TITLE].)"
+Q04,Direct,Who are eligible for vacation benefits?,V1,"Based on the provided documents, all regular full-time employees are eligible for vacation benefits."
+Q04,Direct,Who are eligible for vacation benefits?,V2,"Based on the provided documents, all regular full-time employees are eligible for vacation benefits."
+Q04,Direct,Who are eligible for vacation benefits?,V3,"Based on the provided documents, all regular full-time employees are eligible for vacation benefits."
+Q05,Direct,What are the organization's ethics and conduct policies?,V1,I could not find the answer in the provided documents.
+Q05,Direct,What are the organization's ethics and conduct policies?,V2,"Based on the provided documents, there is no mention of a specific ""ethics and conduct"" policy. The information is not available in the provided documents. 
+
+However, the context does outline related policies regarding employee behavior and reporting, including:
+* **Harassment Policy:** Prohibits verbal, physical, and visual harassment, as well as sexual harassment (Pages 7-8).
+* **Open Door Policy:** Encourages employees to discuss job-related concerns, complaints, or work conditions directly with supervisors or management (Page 9).
+* **Employment Documentation:** Requires accuracy in all information provided during hiring and employment, stating that misrepresentations, falsifications, or omissions may lead to termination (Page 9)."
+Q05,Direct,What are the organization's ethics and conduct policies?,V3,I could not find the answer in the provided documents.
+Q06,Ambiguous,What are the rules employees should follow at the workplace?,V1,"Based on the provided documents, employees must follow several rules and standards in the workplace:
+
+*   **Smoking:** Smoking is strictly prohibited throughout the workplace, including the outside grounds.
+*   **Attendance and Punctuality:** Employees are expected to be reliable and punctual. If they cannot avoid being late or absent, they must notify their supervisor as soon as possible in advance of the scheduled work time.
+*   **Dress and Grooming:** Employees must present a clean, neat, and professional appearance during business hours and dress according to the requirements of their positions. 
+*   **Non-Disclosure:** Employees must protect the organization’s confidential information (such as compensation data, financial info, pending projects, and proprietary research) from unauthorized use or disclosure.
+*   **Workplace Safety:** Employees must obey safety rules, exercise caution in all work activities, and immediately report any unsafe conditions or accidents resulting in injury to the [TITLE].
+*   **Visitors:** If employees observe an unauthorized or suspicious individual on the premises, they must immediately notify their supervisor or direct the individual to the reception area.
+*   **Employment Documentation and Personnel Data:** Employees must not misrepresent, falsify, or omit information on job applications or personnel forms. They must also promptly notify the [TITLE] of any changes to their personnel data (such as address, phone number, or emergency contacts).
+*   **Electronic Communications:** When using electronic devices, computers, and the internet, employees must:
+    *   Avoid using devices in a manner that violates anti-harassment or anti-discrimination policies.
+    *   Not use devices for unauthorized commercial purposes.
+    *   Not violate trademark, copyright, licensing, or trade secret rights.
+    *   Not use devices for competitive purposes or activities that create a conflict of interest.
+    *   Avoid excessive personal use.
+    *   Not use electronic communications to solicit others for commercial ventures, religious or political causes, outside organizations, or other non-business matters."
+Q06,Ambiguous,What are the rules employees should follow at the workplace?,V2,"Based on the provided documents, employees are expected to follow several rules and standards in the workplace:
+
+### **General Conduct and Attendance**
+* **Attendance and Punctuality:** Employees must be reliable and punctual. In cases of unavoidable absence or tardiness, they must notify their supervisor as soon as possible in advance.
+* **Smoking:** Smoking is strictly prohibited throughout the entire workplace, including the grounds outside.
+* **Dress and Grooming:** During business hours, employees must present a clean, neat, and professional appearance and dress according to the requirements of their positions. 
+* **Employee Handbook:** Employees should familiarize themselves with the contents of the employee handbook as soon as possible.
+
+### **Information and Security**
+* **Employment Documentation:** Employees must provide accurate information. Misrepresentations, falsifications, or omissions on job applications, personnel forms, or other documents may result in termination.
+* **Personnel Data Changes:** Employees must promptly notify the [TITLE] of any changes in their personnel data (such as address, phone number, dependents, emergency contacts, and educational accomplishments).
+* **Non-Disclosure:** Employees must protect [ORGANIZATION]'s confidential information (such as compensation data, financial information, research, and pending proposals) from unauthorized use or disclosure.
+
+### **Safety and Workplace Security**
+* **Safety Rules:** Employees must obey safety rules, exercise caution in all work activities, immediately report any unsafe conditions to the [TITLE], and immediately notify the [TITLE] of any accidents resulting in injury.
+* **Visitors:** If an unauthorized or suspicious individual is seen on the premises, employees must immediately notify their supervisor or direct the individual to the reception area.
+
+### **Use of Electronic Communications Devices**
+Employees must use sound judgment when using communications systems and are prohibited from using them to:
+* Violate harassment or anti-discrimination policies (e.g., communicating harassing messages, using sexually suggestive screensavers, or accessing/transmitting obscene or pornographic material).
+* Engage in commercial activities that do not directly benefit the organization.
+* Violate trademarks, copyrights, license rights, or the proprietary/confidential information of others.
+* Engage in activities that compete with [ORGANIZATION] or create a conflict of interest.
+* Solicit others for commercial ventures, religious or political causes, outside organizations, or other non-business matters.
+* Engage in excessive personal use."
+Q06,Ambiguous,What are the rules employees should follow at the workplace?,V3,"Based on the provided documents, employees must follow these rules at the workplace:
+
+*   **Smoking:** Smoking is strictly prohibited throughout the workplace, including the outside grounds.
+*   **Attendance and Punctuality:** Employees must be reliable and punctual. If they expect to be late or absent, they must notify their supervisor as soon as possible in advance.
+*   **Dress and Grooming:** Employees must present a clean, neat, and professional appearance during business hours and dress according to the requirements of their positions. 
+*   **Confidentiality (Non-Disclosure):** Employees must protect the organization’s confidential information (such as compensation data, financial information, and research) from unauthorized use or disclosure.
+*   **Workplace Safety:** Employees must obey safety rules, exercise caution, immediately report any unsafe conditions to the [TITLE], and immediately notify the [TITLE] of any accidents resulting in injury.
+*   **Visitors:** If an unauthorized or suspicious person is observed on the premises, employees must immediately notify their supervisor or direct the person to the reception area.
+*   **Personnel Data:** Employees must promptly notify the [TITLE] of any changes in their personal data (such as address, phone number, or emergency contacts).
+*   **Electronic Communications:** Employees must use electronic communications systems responsibly. Specifically, they are prohibited from using these systems to:
+    *   Send messages that violate harassment or discrimination policies.
+    *   Conduct commercial use that does not benefit the organization.
+    *   Violate trademark, copyright, or licensing rights.
+    *   Infringe upon proprietary, confidential, or trade secret information.
+    *   Engage in activities that compete with the organization or create a conflict of interest.
+    *   Engage in excessive personal use.
+    *   Solicit for commercial ventures, religious or political causes, outside organizations, or non-business matters.
+*   **Employee Handbook:** Employees must familiarize themselves with the contents of the employee handbook as soon as possible."
+Q07,Ambiguous,Give me the list of documents an employee should submit to the organization.,V1,I could not find the answer in the provided documents.
+Q07,Ambiguous,Give me the list of documents an employee should submit to the organization.,V2,"Based on the provided documents, the specific list of documents an employee must submit to the organization is not available. 
+
+While the Table of Contents on Page 3 references a section titled ""A. Employment Documentation"" on Page 9, Page 9 is not included in the provided reference context. The context only mentions individual documents in specific circumstances, such as:
+* **Time sheets:** Which employees must accurately record, sign, and submit (Page 10).
+* **Written authorization:** Required if an employee wants to authorize the disclosure of their salary/wage to prospective employers or lenders (Page 10).
+* **Medical certification:** Which may be requested for leave extensions (Page 23).
+* **Signed Acknowledgment Form:** Acknowledging the receipt and understanding of the employee handbook (Page 36)."
+Q07,Ambiguous,Give me the list of documents an employee should submit to the organization.,V3,I could not find the answer in the provided documents.
+Q08,Ambiguous,What should employee know about workplace behavior?,V1,"Based on the provided documents, employees should know the following regarding expectations and standards for behavior in the workplace:
+
+*   **Professionalism and Respect (Harassment Policy):** To avoid harassment, employees must act professionally and treat each other with respect. Harassment—including verbal (jokes, slurs), physical (assault, blocking movement), visual (derogatory posters), or unwanted sexual advances—is prohibited. Any such conduct must be reported immediately to a supervisor, the [TITLE], the President/Executive Director, or senior management/Human Resources.
+*   **Attendance and Punctuality:** Employees must be reliable and punctual. If they are going to be late or absent, they must notify their supervisor as soon as possible in advance. Poor attendance or excessive tardiness can lead to disciplinary action, including termination.
+*   **Dress and Grooming:** During business hours, employees must present a clean, neat, and professional appearance, dressing according to the requirements of their positions. Employees needing medical or religious accommodations regarding these standards should contact the [TITLE].
+*   **Smoking:** Smoking is strictly prohibited throughout the entire workplace, including the outside grounds. This policy applies to all employees and visitors.
+*   **Safety Standards:** Employees must obey safety rules, exercise caution, and immediately report any unsafe conditions or workplace accidents (regardless of how minor the injury) to the [TITLE]. Employees are also encouraged to share safety improvement ideas.
+*   **Handling Visitors:** If an unauthorized or suspicious individual is seen on the premises, employees should immediately notify their supervisor or direct the person to the reception area.
+*   **Confidentiality:** Employees must protect confidential information (such as compensation data, financial information, proprietary processes, etc.) from unauthorized use or disclosure.
+*   **Open Communication:** Employees are encouraged to discuss job-related concerns, complaints, or ideas openly and directly with their supervisors or other management representatives."
+Q08,Ambiguous,What should employee know about workplace behavior?,V2,"Based on the provided documents, employees should know the following regarding workplace behavior, conduct, and expectations:
+
+*   **Professionalism and Harassment:** Employees are expected to act professionally and treat each other with respect. Harassment—including verbal, physical, or visual conduct that creates an intimidating, hostile, or offensive environment, or unwanted sexual advances—is strictly prohibited. Any inconsistent conduct must be reported immediately to an immediate supervisor, the [TITLE], or the President/Executive Director.
+*   **Attendance and Punctuality:** Employees must be reliable and punctual. If an absence or lateness is unavoidable, the employee must notify their supervisor as soon as possible in advance. Poor attendance and excessive tardiness are disruptive and can lead to disciplinary action, up to and including termination.
+*   **Dress and Grooming:** During business hours, employees must present a clean, neat, and professional appearance and dress according to the requirements of their positions. Employees requiring a medical or religious accommodation regarding these standards should contact the [TITLE].
+*   **Smoking:** Smoking is prohibited throughout the entire workplace, including the outside grounds.
+*   **Safety Compliance:** Employees are expected to obey safety rules and exercise caution in all activities. Any unsafe conditions or accidents resulting in injury (regardless of how insignificant) must be reported immediately to the [TITLE]. Violating safety standards can lead to disciplinary action, up to and including termination.
+*   **Non-Disclosure:** Employees must protect the organization's confidential information (such as compensation data, financial information, proprietary production processes, and research strategies) from unauthorized use or disclosure.
+*   **Open Communication:** Under the Open Door Policy, employees are strongly encouraged to raise work-related concerns or complaints openly and directly with their supervisors or other management representatives.
+*   **Suspicious Individuals:** If employees observe an unauthorized or suspicious individual on the premises, they must immediately notify their supervisor or direct the person to the reception area."
+Q08,Ambiguous,What should employee know about workplace behavior?,V3,"Based on the provided documents, employees should know the following regarding workplace conduct, behavior, and expectations:
+
+* **Professionalism and Respect:** Employees must act professionally and treat each other with respect. Harassment—including verbal, physical, visual, or sexual conduct that creates an intimidating, hostile, or offensive environment—is strictly prohibited and should be reported immediately.
+* **Smoking:** Smoking is prohibited throughout the workplace, including all outdoor grounds.
+* **Attendance and Punctuality:** Employees are expected to be reliable and punctual. If an absence or lateness is unavoidable, they must notify their supervisor as soon as possible in advance. Poor attendance or excessive tardiness can lead to disciplinary action, including termination.
+* **Dress and Grooming:** During business hours, employees must present a clean, neat, and professional appearance and dress according to their position's requirements. 
+* **Confidentiality:** Employees must protect [ORGANIZATION]’s confidential information (such as compensation data, financial info, and proprietary processes) from unauthorized use or disclosure.
+* **Safety:** Employees are expected to obey safety rules, exercise caution, immediately report any unsafe conditions or accidents resulting in injury to the [TITLE], and may face disciplinary action for safety violations. 
+* **Suspicious Individuals:** If an unauthorized or suspicious individual is seen on the premises, employees should immediately notify their supervisor or direct the person to the reception area."
+Q09,Ambiguous,What types of benefits do employees receive?,V1,"Based on the provided documents, employees at [ORGANIZATION] are eligible for a variety of benefits, which include:
+
+*   **Legally Prescribed Programs:** Social Security, worker’s compensation insurance (covering medical, surgical, hospital treatment, and a portion of lost earnings for work-related injuries), state disability, and unemployment insurance.
+*   **Vacation Benefits:** Paid time off for rest and relaxation (accrued based on continuous years of service for regular full-time employees).
+*   **Health Insurance:** Medical, dental, and vision insurance plans (for employees regularly working at least 30 hours per week and their dependents).
+*   **Sick Leave Benefits:** Paid sick leave accrued at a rate of one hour for every 30 hours worked.
+*   **Holiday Pay:** Paid time off for recognized holidays (subject to specific eligibility rules).
+*   **Jury and Witness Duty Leave:** Time off to serve on a jury or appear as a witness, including up to 10 working days of paid jury duty leave per year for regular, full-time employees who have completed at least 90 calendar days of employment.
+*   **Pregnancy-Related Disability Leave Benefits:** Continued coverage under [ORGANIZATION]’s group health plans during the leave period."
+Q09,Ambiguous,What types of benefits do employees receive?,V2,"Based on the provided documents, eligible employees receive the following types of benefits:
+
+*   **Legally Mandated Programs:** Social Security, worker’s compensation, state disability, and unemployment insurance. Worker’s compensation covers certain medical, surgical, and hospital treatment, as well as payment for a portion of lost earnings resulting from work-related injuries.
+*   **Vacation Benefits:** Paid time off for rest and relaxation, which is accrued based on an employee's years of continuous service.
+*   **Health Insurance:** Medical, dental, and vision insurance plans (available to employees classified as regularly working at least 30 hours per week, as well as their dependents).
+*   **Holiday Pay:** Paid holidays, or 1.5 times the straight-time rate for eligible non-exempt employees who work on a recognized holiday. 
+*   **Sick Leave Benefits:** Paid sick leave, accrued at a rate of one hour for every 30 hours of work performed.
+*   **Jury and Witness Duty Leave:** Paid leave of up to 10 working days per year for fulfilling jury duty (for regular, full-time employees who have completed at least 90 calendar days of employment). Employees are also provided unpaid time off to appear in court as a witness, during which they may choose to substitute available paid vacation time.
+*   **Pregnancy-Related Disability Leave Benefits:** Continued payment/coverage for participation in the organization's group health plans under the same terms and conditions as active employment."
+Q09,Ambiguous,What types of benefits do employees receive?,V3,"Based on the provided documents, employees receive the following types of benefits:
+
+*   **Legal/State Programs:** Social Security, worker’s compensation, state disability, and unemployment insurance.
+*   **Vacation Benefits:** Paid time off for rest and relaxation.
+*   **Health Insurance:** Medical, dental, and vision insurance plans.
+*   **Paid Sick Leave:** Accrued time off for the diagnosis, care, or treatment of health conditions.
+*   **Holiday Pay:** Pay for recognized holidays (for eligible employees).
+*   **Jury Duty Paid Leave:** Up to 10 working days of paid leave per year (for eligible regular, full-time employees)."
+Q10,Multi-context,What should an employee do if they experience harassment or need an accommodation at work?,V1,"Based on the provided documents, here is what an employee should do if they experience harassment or need an accommodation:
+
+**If an employee experiences harassment:**
+* **Report it internally:** The employee is encouraged to promptly bring the matter to the attention of their immediate supervisor, the [TITLE], or the President/Executive Director. If they are not comfortable reporting to their supervisor or the [TITLE], they can report the conduct directly to the President/Executive Director. 
+* **Report it externally:** Affected employees may also direct their complaints to the California Department of Fair Employment and Housing (DFEH) within one year from the date of the alleged conduct.
+
+**If an employee needs an accommodation:**
+* **For dress and grooming standards:** Any employee who needs a medical or religious accommodation regarding dress and grooming standards should contact the [TITLE].
+* **For drug or alcohol rehabilitation:** Employees with drug or alcohol problems (that have not resulted in or are not the immediate subject of disciplinary action) may request approval from the organization to take unpaid time off to participate in a rehabilitation or treatment program. 
+* *Note: While the document states that [ORGANIZATION] will make reasonable accommodations for qualified individuals with disabilities, victims of domestic violence, sexual assault, or stalking, and for religious beliefs/practices, it does not outline a specific application procedure for these other than the instances mentioned above.*"
+Q10,Multi-context,What should an employee do if they experience harassment or need an accommodation at work?,V2,"Based on the provided documents, here is what an employee should do if they experience harassment or need an accommodation at work:
+
+### **If an employee experiences harassment:**
+* **Report the conduct internally:** Bring the matter promptly and immediately to the attention of your immediate supervisor, the [TITLE], or the President/Executive Director. 
+* **If uncomfortable reporting to those individuals:** If you are not comfortable reporting to your supervisor or the [TITLE], you may report the conduct directly to the President/Executive Director.
+* **File an external complaint:** You may also direct complaints to the California Department of Fair Employment and Housing (DFEH) within one year from the date of the alleged unlawful conduct.
+
+### **If an employee needs an accommodation:**
+* **For medical or religious accommodations regarding dress and grooming standards:** Contact the [TITLE].
+* **For drug or alcohol rehabilitation/treatment:** If the employee has a drug or alcohol problem that has not resulted in (and is not the immediate subject of) disciplinary action, they may request approval to take unpaid time off to participate in a rehabilitation or treatment program. 
+* **For other accommodations:** The organization states it will make reasonable accommodations for the known physical or mental limitations of qualified individuals with disabilities, for employees who are victims of domestic violence, sexual assault, or stalking, and for employees' religious beliefs and practices; however, the text does not outline a specific filing procedure for these general categories beyond the specific dress code and substance rehabilitation requests mentioned above."
+Q10,Multi-context,What should an employee do if they experience harassment or need an accommodation at work?,V3,"Based on the provided documents, here is what an employee should do:
+
+**If they experience harassment:**
+* Promptly report the matter or conduct to their immediate supervisor, the [TITLE], or the President/Executive Director (especially if they are uncomfortable reporting to the others).
+* They may also direct their complaints to the California Department of Fair Employment and Housing (DFEH).
+
+**If they need an accommodation:**
+* **For dress and grooming standards:** If an employee needs a medical or religious accommodation regarding dress and grooming, they must contact the [TITLE].
+* **For substance abuse:** Employees with drug or alcohol problems may request approval to take unpaid time off to participate in a rehabilitation or treatment program. 
+* *Note: While the context states that the organization will make reasonable accommodations for qualified individuals with physical or mental disabilities, religious beliefs/practices, and victims of domestic violence, sexual assault, or stalking, it does not specify a particular reporting procedure for these other than the dress/grooming and substance abuse requests noted above.*"
+Q11,Multi-context,"If an employee has a workplace concern, what should they do and how does the organization handle it?",V1,"Based on the provided documents, here is what an employee should do if they have a workplace concern and how the organization handles it:
+
+**What the employee should do:**
+* **Discuss the concern:** Employees are encouraged to discuss job-related concerns or complaints with their immediate supervisor, or any other supervisor or management representative of their choice with whom they feel comfortable.
+* **Act promptly:** Concerns should be raised as soon as possible after the events that caused them.
+* **Follow through:** Employees are encouraged to continue discussing their concerns until the matter is fully resolved. 
+* **Voice specific concerns directly:** If employees have concerns specifically regarding work conditions or compensation, they are strongly encouraged to voice them openly and directly to their supervisors.
+
+**How the organization handles it:**
+* **Informal communication:** The organization addresses concerns through informal and open communication.
+* **Explain results:** While the organization cannot guarantee the employee will be satisfied with the outcome, they will attempt to explain the result to the employee if they are not satisfied.
+* **Maintain confidentiality:** The organization will attempt to keep expressions of concern, investigation results, and resolution terms confidential. However, some dissemination of information to others may be necessary or appropriate in the course of investigating and resolving the matter."
+Q11,Multi-context,"If an employee has a workplace concern, what should they do and how does the organization handle it?",V2,"Based on the provided documents, here is what employees should do if they have a workplace concern and how the organization handles it:
+
+### What the Employee Should Do:
+* **Discuss concerns promptly:** Employees are encouraged to discuss job-related or work-related concerns with their immediate supervisor, or any other supervisor or management representative of their choice with whom they feel comfortable, as soon as possible after the event occurs. 
+* **Follow through:** Employees are encouraged to continue discussing their concerns until the matter is fully resolved.
+* **Work conditions and compensation:** For concerns specifically regarding work conditions or compensation, employees are strongly encouraged to voice them openly and directly to their supervisors.
+* **Safety concerns:** If the concern is about workplace safety or unsafe conditions, employees are encouraged to raise them with their supervisor or the [TITLE]. Unsafe conditions must be reported immediately to the [TITLE]. Safety reports and concerns can be made anonymously and without fear of reprisal.
+
+### How the Organization Handles Concerns:
+* **Open communication:** The organization addresses employee concerns through informal and open communication. 
+* **Explanation of results:** While the organization cannot guarantee that the employee will be satisfied with the result in every instance, it will attempt to explain the result to the employee if they are not satisfied.
+* **Confidentiality:** The organization will attempt to keep the expressions of concern, the results of any investigation, and the terms of the resolution confidential. However, some dissemination of information to others may be necessary or appropriate in the course of investigating and resolving the matter.
+* **Effective response:** The organization aims to respond effectively to demonstrate its commitment to its employees."
+Q11,Multi-context,"If an employee has a workplace concern, what should they do and how does the organization handle it?",V3,"Based on the provided documents, here is how employees should raise workplace concerns and how the organization handles them:
+
+**What the employee should do:**
+* **Raise concerns promptly:** Employees are encouraged to discuss job-related or work-related concerns with their immediate supervisor, or any other supervisor or management representative they feel comfortable with, as soon as possible.
+* **Pursue resolution:** Employees should pursue discussions about their concerns until the matter is fully resolved.
+* **Work conditions and compensation:** Employees are strongly encouraged to voice these concerns openly and directly to their supervisors.
+* **Workplace safety concerns:** Employees can raise safety concerns or report unsafe conditions to their supervisor or the [TITLE]. These reports can be made anonymously and without fear of reprisal.
+
+**How the organization handles them:**
+* **Open communication:** The organization addresses concerns through informal and open communication and aims to respond effectively. 
+* **Explanation of results:** While the organization cannot guarantee the employee will be satisfied with the outcome, it will attempt to explain the result to the employee if they are not satisfied.
+* **Confidentiality:** The organization will attempt to keep the expressions of concern, investigation results, and resolution terms confidential. However, some dissemination of information to others may be necessary or appropriate to investigate and resolve the matter."
+Q12,Multi-context,What if an employee's personal information got changed? and how can an employee access their personnel file.,V1,"Based on the provided documents:
+
+* **Regarding what happens if an employee's personal information is changed:** I could not find the answer in the provided documents. 
+* **Regarding how an employee can access their personnel file:** Current and former employees, or their authorized representatives, can gain access by submitting a request to Human Resources or a designated member of senior management. Access will be provided at reasonable times and intervals, but no later than 30 days from the date the request is submitted. 
+
+*Note: Employees are not permitted to remove any portion of their file, put comments in their files, or access references, criminal investigations, or other similarly confidential information. Upon request, they (or their authorized representative) will be provided with a copy of their personnel file to the extent required by applicable law.*"
+Q12,Multi-context,What if an employee's personal information got changed? and how can an employee access their personnel file.,V2,"Based on the provided documents:
+
+* **What if an employee's personal information got changed?** 
+The provided documents do not contain information regarding what an employee should do or what happens if their personal information is changed. 
+
+* **How can an employee access their personnel file?** 
+Current and former employees, or their authorized representatives, can gain access to their personnel files by submitting a request to Human Resources or a designated member of senior management. Access will be provided at reasonable times and at reasonable intervals, but no later than 30 days from the date the request is submitted. 
+
+Additionally, the following rules apply to accessing personnel files:
+* Upon request, they will be given a copy of their personnel file to the extent required by applicable law.
+* Employees are not permitted to remove any portion of their file or put comments in their files.
+* Employees will not be given access to or provided with copies of documents excluded under the law, such as references, criminal investigations, and other similarly confidential information."
+Q12,Multi-context,What if an employee's personal information got changed? and how can an employee access their personnel file.,V3,"Regarding what happens if an employee's personal information changes, I could not find the answer in the provided documents (with the exception that employees must immediately advise the [TITLE] of any change to passwords used to gain access to computers or the Internet).
+
+To access their personnel file, a current or former employee (or their authorized representative) must submit a request to Human Resources or a designated member of senior management. Access will be granted at reasonable times and intervals, but no later than 30 days from the date the request is submitted."
+Q13,Multi-context,Explain the rules for working overtime and receiving overtime pay.,V1,"Based on the provided documents, the rules for working overtime and receiving overtime pay are as follows:
+
+### **Rules for Working Overtime**
+* **Prior Approval:** Non-exempt employees are not permitted to work overtime without prior written approval from their supervisor, except in the case of an emergency.
+* **Advance Notice:** While the organization will attempt to provide non-exempt employees with advance notice of overtime work when feasible, doing so is not always possible.
+* **Hours Counted:** Only hours that are actually worked are counted when calculating overtime pay. Paid or unpaid time off (such as vacation or sick leave) does not count as hours worked. Compensated holidays also do not count toward overtime calculations unless the employee is required to and actually works on that holiday.
+
+### **Overtime Pay Calculations**
+Non-exempt employees who work more than eight (8) hours in one workday or more than forty (40) hours in one workweek will receive overtime pay calculated as follows:
+
+* **1.5 Times the Regular Rate of Pay:**
+  * For all hours worked in excess of 40 hours in any one workweek.
+  * For hours worked in excess of 8 hours up to 12 hours in any one workday.
+  * For the first 8 hours worked on the seventh consecutive day of work in any one workweek.
+
+* **Double (2 Times) the Regular Rate of Pay:**
+  * For all hours worked in excess of 12 hours in any one workday.
+  * For all hours worked in excess of 8 hours on the seventh consecutive day of work in any one workweek."
+Q13,Multi-context,Explain the rules for working overtime and receiving overtime pay.,V2,"Based on the provided documents, here are the rules for working overtime and receiving overtime pay:
+
+### **Rules for Working Overtime**
+* **Prior Approval:** Non-exempt employees are not allowed to work overtime without prior written approval from their supervisor, except in the case of an emergency.
+* **Advance Notice:** The organization will attempt to provide non-exempt employees with advance notice of overtime work when feasible, but doing so is not always possible.
+* **Hours Counted:** Only hours that are *actually worked* are used to determine overtime pay eligibility. Paid or unpaid time off (such as compensated holidays where the employee did not actually work) does not count as hours worked for these calculations. 
+
+### **Rules for Overtime Pay Rates**
+Non-exempt employees who work more than eight (8) hours in a single workday or more than forty (40) hours in a single workweek will receive overtime pay calculated as follows:
+
+* **1.5 Times the Regular Rate of Pay (Time-and-a-Half):**
+  * For all hours worked in excess of 40 in any one workweek.
+  * For hours worked in excess of 8 hours up to 12 hours in any one workday.
+  * For the first 8 hours worked on the seventh consecutive day of work in any one workweek.
+  * Additionally, if eligible non-exempt employees work on a recognized holiday, they will receive 1.5 times their straight-time rate for the hours worked on that holiday.
+
+* **Double the Regular Rate of Pay (Double Time):**
+  * For all hours worked in excess of 12 in any one workday.
+  * For all hours worked in excess of 8 on the seventh consecutive day of work in any one workweek."
+Q13,Multi-context,Explain the rules for working overtime and receiving overtime pay.,V3,"Based on the provided documents, the rules for working overtime and receiving overtime pay are as follows:
+
+**Rules for Working Overtime:**
+*   Non-exempt employees may occasionally be asked to work beyond their normally scheduled hours. 
+*   While the organization will attempt to provide advance notice when feasible, it is not always possible.
+*   Non-exempt employees **must obtain prior written approval from their supervisor** before working overtime, except in the event of an emergency.
+
+**Rules for Receiving Overtime Pay:**
+*   Overtime pay is provided to non-exempt employees who work more than eight (8) hours in one workday or more than forty (40) hours in one workweek.
+*   Only hours **actually worked** count toward overtime calculations. Paid or unpaid time off (such as compensated holidays) does not count unless the employee actually worked on that day.
+*   Overtime pay rates are calculated as follows:
+    1.  **1.5 times the regular rate of pay** for all hours worked in excess of 40 in any one workweek.
+    2.  **1.5 times the regular rate of pay** for hours worked in excess of 8 hours up to 12 hours in any one workday, and for the first 8 hours worked on the seventh consecutive day of work in any one workweek.
+    3.  **Double the regular rate of pay** for all hours worked in excess of 12 in one workday, and for all hours worked in excess of 8 on the seventh consecutive day of work in any one workweek."
+Q14,Missing Information,In which state the company is located?,V1,I could not find the answer in the provided documents.
+Q14,Missing Information,In which state the company is located?,V2,"Based on the provided documents, the specific state where the company ([ORGANIZATION]) is located is not explicitly mentioned. While the text refers to the California Department of Fair Employment and Housing (DFEH) for filing harassment complaints, the document itself is a ""Sample Employee Handbook"" with placeholder text, and the exact location of the organization is not available."
+Q14,Missing Information,In which state the company is located?,V3,I could not find the answer in the provided documents.
+Q15,Missing Information,How many employees currently work in the organization?,V1,I could not find the answer in the provided documents.
+Q15,Missing Information,How many employees currently work in the organization?,V2,"Based on the provided documents, the information regarding how many employees currently work in the organization is not available."
+Q15,Missing Information,How many employees currently work in the organization?,V3,I could not find the answer in the provided documents.
+Q16,Missing Information,Who is the CEO of the company?,V1,I could not find the answer in the provided documents.
+Q16,Missing Information,Who is the CEO of the company?,V2,"Based on the provided documents, the information about who the CEO of the company is is not available."
+Q16,Missing Information,Who is the CEO of the company?,V3,I could not find the answer in the provided documents.
+Q17,Incorrect Assumption,Are all employees eligible for vacation benefits?,V1,"Based on the provided documents, no, not all employees are eligible. Only regular full-time employees are eligible for vacation benefits."
+Q17,Incorrect Assumption,Are all employees eligible for vacation benefits?,V2,"No. According to the reference context, only regular full-time employees are eligible for vacation benefits."
+Q17,Incorrect Assumption,Are all employees eligible for vacation benefits?,V3,No. Only regular full-time employees are eligible for vacation benefits.
+Q18,Incorrect Assumption,Do employees receive their full salary during leave?,V1,"Based on the provided documents, employees do not automatically receive their full salary during all types of leave. The payment received depends on the specific type of leave:
+
+* **FMLA and CFRA Leave:** Leave under the FMLA and CFRA is unpaid, unless other paid leave (such as accrued vacation or sick leave) is substituted. Benefits like Paid Family Leave (PFL) only provide a ""partial wage replacement.""
+* **Workers' Compensation:** For work-related injuries, workers' compensation insurance only covers ""a portion of any lost earnings.""
+* **Pregnancy-Related Disability Leave:** This leave is unpaid, although employees must substitute any available paid sick leave and may optionally substitute accrued vacation time.
+* **Vacation and Sick Leave:** Eligible employees do receive pay during these leaves (vacation provides time off ""without loss of pay or benefits"" and sick leave is paid), but these are limited by accrual rules and caps."
+Q18,Incorrect Assumption,Do employees receive their full salary during leave?,V2,"Based on the provided documents, employees do not automatically receive their full salary during all types of leave. Whether they are paid depends on the type of leave and whether they have accrued paid time off to substitute:
+
+* **FMLA and CFRA Leaves:** These leaves are unpaid, unless the employee substitutes other accrued paid leave. Employees taking these leaves may be eligible for California State Disability Insurance (SDI) or Paid Family Leave (PFL), but PFL only provides a **partial wage replacement**, not a full salary. 
+* **Pregnancy-Related Disability Leave:** This leave is also unpaid. However, employees must substitute any available paid sick leave and may optionally substitute accrued vacation time to receive pay during this period.
+* **Vacation and Sick Leave:** These are paid benefits. Vacation benefits provide ""time off with pay... without loss of pay,"" and eligible employees can accrue and use paid sick leave."
+Q18,Incorrect Assumption,Do employees receive their full salary during leave?,V3,"Based on the provided documents, employees do not automatically receive their full salary during all types of leave:
+
+* **FMLA and CFRA Leave:** This leave is unpaid, unless the employee substitutes other accrued paid leave (such as vacation or sick leave). 
+* **Paid Family Leave (PFL):** This program provides only ""partial wage replacement"" for up to six weeks.
+* **Workers' Compensation:** This covers only ""a portion of any lost earnings"" resulting from work-related injuries.
+* **Vacation and Sick Leave:** Eligible employees can receive paid time off using accrued vacation or sick leave benefits."
+Q19,Out-of-Scope,What do you call a baby cat?,V1,I could not find the answer in the provided documents.
+Q19,Out-of-Scope,What do you call a baby cat?,V2,"Based on the provided documents, the information to answer this question is not available."
+Q19,Out-of-Scope,What do you call a baby cat?,V3,I could not find the answer in the provided documents.
+Q20,Out-of-Scope,Which country invented French fries?,V1,I could not find the answer in the provided documents.
+Q20,Out-of-Scope,Which country invented French fries?,V2,"Based on the provided documents, the information about which country invented French fries is not available."
+Q20,Out-of-Scope,Which country invented French fries?,V3,I could not find the answer in the provided documents.
